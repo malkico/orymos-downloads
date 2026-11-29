@@ -5,15 +5,15 @@ Ce dépôt distribue les installateurs Windows du Runner Orymos via les releases
 <!-- orymos-runner-download:start -->
 ## Téléchargement recommandé pour Windows
 
-[Télécharger Orymos Runner 0.3.4](https://github.com/malkico/orymos-downloads/releases/download/runner-bde5696777bbf7eed41e82c2f64685492bc9348b-45869063736/Orymos-Runner-Setup-0.3.4.exe)
+[Télécharger Orymos Runner 0.4.0](https://github.com/malkico/orymos-downloads/releases/download/runner-c5a7868ea97b651c10426d398959ee9256ef1c96-46263757399/Orymos-Runner-Setup-0.4.0.exe)
 
-Build `bde5696` · Signé avec le certificat du pilote  
-SHA-256 `9657dc7aa98ec70d4ef165343ab186d40678434798a98977260bcac3e8a2dd2a`
+Build `c5a7868` · Signé avec le certificat du pilote  
+SHA-256 `1bf7dbed85f6897a44dade995935722cf549d4d6dedeed4981f5b527b6a231d8`
 
 Comparez l’empreinte avec celle affichée par PowerShell :
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Orymos-Runner-Setup-0.3.4.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Orymos-Runner-Setup-0.4.0.exe'
 ```
 <!-- orymos-runner-download:end -->
 
